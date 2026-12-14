@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+**/dist
+.git
+.github
+apps/ios-objc
+apps/web/node_modules
+*.log
+.env
+.env.local

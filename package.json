@@ -1,0 +1,19 @@
+{
+  "name": "workflow-platform",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.28.5",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "pnpm -r --sort build",
+    "dev": "pnpm --filter @wf/api dev",
+    "dev:web": "pnpm --filter @wf/web dev",
+    "test": "pnpm -r --sort test",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

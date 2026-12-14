@@ -1,0 +1,43 @@
+name: FlowForge
+options:
+  bundleIdPrefix: com.flowforge
+  deploymentTarget:
+    iOS: "15.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+targets:
+  FlowForge:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: FlowForge
+        excludes:
+          - "Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.flowforge.app
+        INFOPLIST_FILE: FlowForge/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_BITCODE: NO
+        CLANG_ENABLE_MODULES: YES
+        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+        SWIFT_VERSION: "5.0"
+        HEADER_SEARCH_PATHS: "$(SRCROOT)/FlowForge"
+schemes:
+  FlowForge:
+    build:
+      targets:
+        FlowForge: all
+    run:
+      config: Debug
+    archive:
+      config: Release
