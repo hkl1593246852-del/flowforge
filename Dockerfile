@@ -5,7 +5,7 @@ WORKDIR /app
 RUN corepack enable && corepack prepare pnpm@11.28.5 --activate
 
 COPY . .
-RUN pnpm install --frozen-lockfile \
+RUN pnpm install --frozen-lockfile --ignore-scripts \
   && pnpm --filter @wf/shared build \
   && pnpm --filter @wf/graph-validator build \
   && pnpm --filter @wf/api build
